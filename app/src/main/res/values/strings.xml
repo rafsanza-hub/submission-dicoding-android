@@ -1,0 +1,23 @@
+<resources>
+    <string name="app_name">SubmissionDicoding</string>
+    <string name="title_home">Home</string>
+    <string name="title_upcoming">Upcoming</string>
+    <string name="title_finished">Finished</string>
+
+    <string name="owner_placeholder">Penyelenggara: %1$s</string>
+    <string name="time_placeholder">Waktu: %1$s</string>
+    <string name="quota_placeholder">Sisa Kuota: %1$d</string>
+    <string name="invalid_event_id">Event ID tidak valid</string>
+    <string name="link_not_available">Link tidak tersedia</string>
+
+
+    <!-- Checkout activity -->
+    <string name="title_activity_event_detail">EventDetailActivity</string>
+    <string name="register_now">Daftar Sekarang</string>
+    <string name="event_title">Judul Event</string>
+    <string name="_12_feb_2026">12 Feb 2026</string>
+    <string name="finished_event">Finished Event</string>
+    <string name="dicoding_event">Dicoding Event</string>
+    <string name="upcoming_event">Upcoming Event</string>
+    <string name="hasil_pencarian">Hasil Pencarian</string>
+</resources>
